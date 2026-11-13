@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "сурпо ыа.2fe88018\\x64\\Debug\\сурпо ыаыаыаыаыаыа.obj",
+            "outputs": [
+                "сурпо ыа.2fe88018\\x64\\Debug\\сурпо ыаыаыаыаыаыа.cpp.obj.dt.module.json",
+                "сурпо ыа.2fe88018\\x64\\Debug\\сурпо ыаыаыаыаыаыа.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
